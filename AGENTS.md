@@ -1,6 +1,6 @@
 # Agent notes: indiana_retrac_last_year
 
-Public GitHub. MIT. Question: Do last year’s Re-TRAC county-to-facility shipments beat a mileage-plus-population assignment on held-out quarters?
+Public GitHub. MITNC-1.0. Question: Do last year’s Re-TRAC county-to-facility shipments beat a mileage-plus-population assignment on held-out quarters?
 
 Live lock `5800fc3`: two answers. Last year wins the assignment (6504.7 vs 16633.0 on 4370 cells). Last year loses the county total (23313.3 vs 0.0). Do not average it. Origin-total bar RMSE is 0 by construction, not a counter-finding. Do not restamp `5800fc3`. Stay off winter Pages. This tree is last-year assignment, not a CPC row and not a truck route.
 
